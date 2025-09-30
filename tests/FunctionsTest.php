@@ -13,6 +13,10 @@ final class FunctionsTest extends TestCase{
     public function testAddNegInt():void{
         $this->assertSame(-5, addInt(-2,-3));
     }
+    public function testAddZeroInt():void{
+        $this->assertSame(3, addInt(0,3));
+        $this->assertSame(2, addInt(2,0));
+    }
 }
 
 
